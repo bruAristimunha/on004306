@@ -13,9 +13,9 @@ import warnings
 
 import numpy as np
 
-ROOT = Path('/expanse/lustre/projects/sdp190/bpinto/fix-staging')
+ROOT = Path('<PATH_TO_DATA>/fix-staging')
 HERE = ROOT / 'signal-r7'
-CACHE = Path('/expanse/lustre/projects/sdp190/bpinto/eegdash-mirror/batch4/data')
+CACHE = Path('<PATH_TO_DATA>/eegdash-mirror/batch4/data')
 assert os.environ.get('SLURM_JOB_ID'), 'must run on compute node'
 rows = json.loads((HERE / 'input.json').read_text())
 

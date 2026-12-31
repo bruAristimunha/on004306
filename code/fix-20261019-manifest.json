@@ -10,7 +10,7 @@
     "size": 2538919936,
     "sha256": "f6eb6dee261b524b0672d1fdda0f7cc3d5cdd3c8c0e11dce48097935c6ad0807",
     "annex_key": "SHA256E-s2538919936--f6eb6dee261b524b0672d1fdda0f7cc3d5cdd3c8c0e11dce48097935c6ad0807.fdt",
-    "staged_path": "/expanse/lustre/projects/sdp190/bpinto/fix-staging/on004306/sub-010/ses-01/eeg/sub-010_ses-01_task-experiment_run-01_eeg.fdt",
+    "staged_path": "<PATH_TO_DATA>/fix-staging/on004306/sub-010/ses-01/eeg/sub-010_ses-01_task-experiment_run-01_eeg.fdt",
     "signal_bytes_unchanged": true,
     "verification": {
       "dataset": "on004306",
@@ -52,7 +52,7 @@
     "size": 1960036864,
     "sha256": "f0fc417beead1a75e007d4a6f3d043146701d592a67d06cbcacb4c11ae5baa50",
     "annex_key": "SHA256E-s1960036864--f0fc417beead1a75e007d4a6f3d043146701d592a67d06cbcacb4c11ae5baa50.fdt",
-    "staged_path": "/expanse/lustre/projects/sdp190/bpinto/fix-staging/on004306/sub-011/ses-01/eeg/sub-011_ses-01_task-experiment_run-01_eeg.fdt",
+    "staged_path": "<PATH_TO_DATA>/fix-staging/on004306/sub-011/ses-01/eeg/sub-011_ses-01_task-experiment_run-01_eeg.fdt",
     "signal_bytes_unchanged": true,
     "verification": {
       "dataset": "on004306",
@@ -94,7 +94,7 @@
     "size": 2382914048,
     "sha256": "adb1bf8130dfc54783fa07e05b3a7b5a0f3a4be15a4042507090bfd461019c2d",
     "annex_key": "SHA256E-s2382914048--adb1bf8130dfc54783fa07e05b3a7b5a0f3a4be15a4042507090bfd461019c2d.fdt",
-    "staged_path": "/expanse/lustre/projects/sdp190/bpinto/fix-staging/on004306/sub-012/ses-01/eeg/sub-012_ses-01_task-experiment_run-01_eeg.fdt",
+    "staged_path": "<PATH_TO_DATA>/fix-staging/on004306/sub-012/ses-01/eeg/sub-012_ses-01_task-experiment_run-01_eeg.fdt",
     "signal_bytes_unchanged": true,
     "verification": {
       "dataset": "on004306",
@@ -136,7 +136,7 @@
     "size": 2423283200,
     "sha256": "140474a81822387278a7ecc80a5a129949cbc3c8e43455d3851d948d90b13f1d",
     "annex_key": "SHA256E-s2423283200--140474a81822387278a7ecc80a5a129949cbc3c8e43455d3851d948d90b13f1d.fdt",
-    "staged_path": "/expanse/lustre/projects/sdp190/bpinto/fix-staging/on004306/sub-012/ses-02/eeg/sub-012_ses-02_task-experiment_run-01_eeg.fdt",
+    "staged_path": "<PATH_TO_DATA>/fix-staging/on004306/sub-012/ses-02/eeg/sub-012_ses-02_task-experiment_run-01_eeg.fdt",
     "signal_bytes_unchanged": true,
     "verification": {
       "dataset": "on004306",
@@ -178,7 +178,7 @@
     "size": 2445250048,
     "sha256": "fca809f9accb2398daa03d641c8df4298abc75d1c41299e82bf961c70fdfaece",
     "annex_key": "SHA256E-s2445250048--fca809f9accb2398daa03d641c8df4298abc75d1c41299e82bf961c70fdfaece.fdt",
-    "staged_path": "/expanse/lustre/projects/sdp190/bpinto/fix-staging/on004306/sub-013/ses-01/eeg/sub-013_ses-01_task-experiment_run-01_eeg.fdt",
+    "staged_path": "<PATH_TO_DATA>/fix-staging/on004306/sub-013/ses-01/eeg/sub-013_ses-01_task-experiment_run-01_eeg.fdt",
     "signal_bytes_unchanged": true,
     "verification": {
       "dataset": "on004306",
@@ -220,7 +220,7 @@
     "size": 2293791232,
     "sha256": "a892259fca80bc05bcc11ad2b673f26db8c31d03be0c314371b1cbc344835ba6",
     "annex_key": "SHA256E-s2293791232--a892259fca80bc05bcc11ad2b673f26db8c31d03be0c314371b1cbc344835ba6.fdt",
-    "staged_path": "/expanse/lustre/projects/sdp190/bpinto/fix-staging/on004306/sub-014/ses-01/eeg/sub-014_ses-01_task-experiment_run-01_eeg.fdt",
+    "staged_path": "<PATH_TO_DATA>/fix-staging/on004306/sub-014/ses-01/eeg/sub-014_ses-01_task-experiment_run-01_eeg.fdt",
     "signal_bytes_unchanged": true,
     "verification": {
       "dataset": "on004306",
@@ -262,7 +262,7 @@
     "size": 2662147072,
     "sha256": "cb0b2f63f79ac15cb84bdeca6a667d4829496cba8466b8f752388a4ab0a74a9d",
     "annex_key": "SHA256E-s2662147072--cb0b2f63f79ac15cb84bdeca6a667d4829496cba8466b8f752388a4ab0a74a9d.fdt",
-    "staged_path": "/expanse/lustre/projects/sdp190/bpinto/fix-staging/on004306/sub-014/ses-02/eeg/sub-014_ses-02_task-experiment_run-01_eeg.fdt",
+    "staged_path": "<PATH_TO_DATA>/fix-staging/on004306/sub-014/ses-02/eeg/sub-014_ses-02_task-experiment_run-01_eeg.fdt",
     "signal_bytes_unchanged": true,
     "verification": {
       "dataset": "on004306",
@@ -304,7 +304,7 @@
     "size": 1767888384,
     "sha256": "7d5b9b0f2cc6b06d3dab1df2d13f47f6c548d35bc8ac10e36b569168d33c056b",
     "annex_key": "SHA256E-s1767888384--7d5b9b0f2cc6b06d3dab1df2d13f47f6c548d35bc8ac10e36b569168d33c056b.fdt",
-    "staged_path": "/expanse/lustre/projects/sdp190/bpinto/fix-staging/on004306/sub-015/ses-01/eeg/sub-015_ses-01_task-experiment_run-01_eeg.fdt",
+    "staged_path": "<PATH_TO_DATA>/fix-staging/on004306/sub-015/ses-01/eeg/sub-015_ses-01_task-experiment_run-01_eeg.fdt",
     "signal_bytes_unchanged": true,
     "verification": {
       "dataset": "on004306",
@@ -346,7 +346,7 @@
     "size": 2639664128,
     "sha256": "0e85b82fd115bf1b5990e7d64c4f01ba1f2ec5f73e020e864e4f3de3f36e5f09",
     "annex_key": "SHA256E-s2639664128--0e85b82fd115bf1b5990e7d64c4f01ba1f2ec5f73e020e864e4f3de3f36e5f09.fdt",
-    "staged_path": "/expanse/lustre/projects/sdp190/bpinto/fix-staging/on004306/sub-015/ses-02/eeg/sub-015_ses-02_task-experiment_run-01_eeg.fdt",
+    "staged_path": "<PATH_TO_DATA>/fix-staging/on004306/sub-015/ses-02/eeg/sub-015_ses-02_task-experiment_run-01_eeg.fdt",
     "signal_bytes_unchanged": true,
     "verification": {
       "dataset": "on004306",
@@ -388,7 +388,7 @@
     "size": 2222176768,
     "sha256": "5851aa9192f7a656bb3af46d5be9eaa46b53d2e96b6731dab18ef9dbc6dcb2b9",
     "annex_key": "SHA256E-s2222176768--5851aa9192f7a656bb3af46d5be9eaa46b53d2e96b6731dab18ef9dbc6dcb2b9.fdt",
-    "staged_path": "/expanse/lustre/projects/sdp190/bpinto/fix-staging/on004306/sub-016/ses-01/eeg/sub-016_ses-01_task-experiment_run-01_eeg.fdt",
+    "staged_path": "<PATH_TO_DATA>/fix-staging/on004306/sub-016/ses-01/eeg/sub-016_ses-01_task-experiment_run-01_eeg.fdt",
     "signal_bytes_unchanged": true,
     "verification": {
       "dataset": "on004306",
@@ -430,7 +430,7 @@
     "size": 2394520064,
     "sha256": "d2da3863707db84210a93d81cceba051e4dd9701d5551668871370c2c310815d",
     "annex_key": "SHA256E-s2394520064--d2da3863707db84210a93d81cceba051e4dd9701d5551668871370c2c310815d.fdt",
-    "staged_path": "/expanse/lustre/projects/sdp190/bpinto/fix-staging/on004306/sub-017/ses-01/eeg/sub-017_ses-01_task-experiment_run-01_eeg.fdt",
+    "staged_path": "<PATH_TO_DATA>/fix-staging/on004306/sub-017/ses-01/eeg/sub-017_ses-01_task-experiment_run-01_eeg.fdt",
     "signal_bytes_unchanged": true,
     "verification": {
       "dataset": "on004306",
@@ -472,7 +472,7 @@
     "size": 1876507136,
     "sha256": "86144fc12a83b4a0d1518cebc2ff0ea51236f27d020170ef96338296e2591941",
     "annex_key": "SHA256E-s1876507136--86144fc12a83b4a0d1518cebc2ff0ea51236f27d020170ef96338296e2591941.fdt",
-    "staged_path": "/expanse/lustre/projects/sdp190/bpinto/fix-staging/on004306/sub-018/ses-01/eeg/sub-018_ses-01_task-experiment_run-01_eeg.fdt",
+    "staged_path": "<PATH_TO_DATA>/fix-staging/on004306/sub-018/ses-01/eeg/sub-018_ses-01_task-experiment_run-01_eeg.fdt",
     "signal_bytes_unchanged": true,
     "verification": {
       "dataset": "on004306",
@@ -514,7 +514,7 @@
     "size": 1773380608,
     "sha256": "3fc694dcca9b0a853e42cbb171c9da5710cd518b76e72b8bc3a15519ba05c7c0",
     "annex_key": "SHA256E-s1773380608--3fc694dcca9b0a853e42cbb171c9da5710cd518b76e72b8bc3a15519ba05c7c0.fdt",
-    "staged_path": "/expanse/lustre/projects/sdp190/bpinto/fix-staging/on004306/sub-019/ses-01/eeg/sub-019_ses-01_task-experiment_run-01_eeg.fdt",
+    "staged_path": "<PATH_TO_DATA>/fix-staging/on004306/sub-019/ses-01/eeg/sub-019_ses-01_task-experiment_run-01_eeg.fdt",
     "signal_bytes_unchanged": true,
     "verification": {
       "dataset": "on004306",
@@ -556,7 +556,7 @@
     "size": 2524281856,
     "sha256": "7f84ebf9bc8a6b0b23a07ffa7d44c7da8994a03137e58653665b953ab0910bfc",
     "annex_key": "SHA256E-s2524281856--7f84ebf9bc8a6b0b23a07ffa7d44c7da8994a03137e58653665b953ab0910bfc.fdt",
-    "staged_path": "/expanse/lustre/projects/sdp190/bpinto/fix-staging/on004306/sub-03/ses-03/eeg/sub-03_ses-03_task-experiment_run-01_eeg.fdt",
+    "staged_path": "<PATH_TO_DATA>/fix-staging/on004306/sub-03/ses-03/eeg/sub-03_ses-03_task-experiment_run-01_eeg.fdt",
     "signal_bytes_unchanged": true,
     "verification": {
       "dataset": "on004306",
@@ -598,7 +598,7 @@
     "size": 2414887424,
     "sha256": "5a46e735b1c9e0c5b7579b99e2d0886d05a8cb898d5f77c550eaccde50f4e90e",
     "annex_key": "SHA256E-s2414887424--5a46e735b1c9e0c5b7579b99e2d0886d05a8cb898d5f77c550eaccde50f4e90e.fdt",
-    "staged_path": "/expanse/lustre/projects/sdp190/bpinto/fix-staging/on004306/sub-08/ses-03/eeg/sub-08_ses-03_task-experiment_run-01_eeg.fdt",
+    "staged_path": "<PATH_TO_DATA>/fix-staging/on004306/sub-08/ses-03/eeg/sub-08_ses-03_task-experiment_run-01_eeg.fdt",
     "signal_bytes_unchanged": true,
     "verification": {
       "dataset": "on004306",
